@@ -1,0 +1,39 @@
+Dependencies for Project 'stm32f407xx_driver', Target 'Application': (DO NOT MODIFY !)
+CompilerVersion: 6220000::V6.22::ARMCLANG
+F (.\main.h)(0x67617A98)()
+F (.\main.c)(0x67617A98)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -gdwarf-4 -O0 -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../../../CortexMx/Drivers/Inc -I ../../../Drivers/STM32/STM32F407VG_Drivers/Inc -I ../../../Drivers/STM32/STM32F407VG_Drivers/Src -I ../../../Drivers/ARM/m4-I./RTE/_Application-IC:/Users/Asus/AppData/Local/Arm/Packs/ARM/CMSIS/6.1.0/CMSIS/Core/Include-IC:/Users/Asus/AppData/Local/Arm/Packs/Keil/STM32F4xx_DFP/2.17.1/Drivers/CMSIS/Device/ST/STM32F4xx/Include-D__UVISION_VERSION="540" -DSTM32F407xx -D_RTE_-o ./objects/main.o -MMD)
+I (main.h)(0x674974EC)
+F (.\Example\001_HSE_HSI_Configure.c)(0x67617A98)()
+F (..\Drivers\STM32F407VG_Drivers\Inc\stm32f407xx.h)(0x67617A97)()
+F (..\Drivers\STM32F407VG_Drivers\Inc\stm32f407xx_adc_driver.h)(0x67617A97)()
+F (..\Drivers\STM32F407VG_Drivers\Inc\stm32f407xx_bxcan_driver.h)(0x67617A97)()
+F (..\Drivers\STM32F407VG_Drivers\Inc\stm32f407xx_dma_driver.h)(0x67617A97)()
+F (..\Drivers\STM32F407VG_Drivers\Inc\stm32f407xx_exti_driver.h)(0x67617A97)()
+F (..\Drivers\STM32F407VG_Drivers\Inc\stm32f407xx_flash_driver.h)(0x67617A97)()
+F (..\Drivers\STM32F407VG_Drivers\Inc\stm32f407xx_gpio_driver.h)(0x67617A97)()
+F (..\Drivers\STM32F407VG_Drivers\Inc\stm32f407xx_i2c_driver.h)(0x67617A97)()
+F (..\Drivers\STM32F407VG_Drivers\Inc\stm32f407xx_iwdg_driver.h)(0x67617A97)()
+F (..\Drivers\STM32F407VG_Drivers\Inc\stm32f407xx_pwr_driver.h)(0x67617A97)()
+F (..\Drivers\STM32F407VG_Drivers\Inc\stm32f407xx_rcc_driver.h)(0x67617A97)()
+F (..\Drivers\STM32F407VG_Drivers\Inc\stm32f407xx_rtc_driver.h)(0x67617A97)()
+F (..\Drivers\STM32F407VG_Drivers\Inc\stm32f407xx_spi_driver.h)(0x67617A97)()
+F (..\Drivers\STM32F407VG_Drivers\Inc\stm32f407xx_timer_driver.h)(0x67617A97)()
+F (..\Drivers\STM32F407VG_Drivers\Inc\stm32f407xx_uart_driver.h)(0x67617A97)()
+F (..\Drivers\STM32F407VG_Drivers\Inc\stm32f407xx_wwdg_driver.h)(0x67617A97)()
+F (..\Drivers\ARM\m4\CortexM4.h)(0x67617A97)()
+F (..\Drivers\STM32F407VG_Drivers\Src\stm32f407xx_adc_driver.c)(0x67617A97)()
+F (..\Drivers\STM32F407VG_Drivers\Src\stm32f407xx_bxcan_driver.c)(0x67617A97)()
+F (..\Drivers\STM32F407VG_Drivers\Src\stm32f407xx_dma_driver.c)(0x67617A97)()
+F (..\Drivers\STM32F407VG_Drivers\Src\stm32f407xx_exti_driver.c)(0x67617A97)()
+F (..\Drivers\STM32F407VG_Drivers\Src\stm32f407xx_flash_driver.c)(0x67617A97)()
+F (..\Drivers\STM32F407VG_Drivers\Src\stm32f407xx_gpio_driver.c)(0x67617A97)()
+F (..\Drivers\STM32F407VG_Drivers\Src\stm32f407xx_i2c_driver.c)(0x67617A97)()
+F (..\Drivers\STM32F407VG_Drivers\Src\stm32f407xx_iwdg_driver.c)(0x67617A97)()
+F (..\Drivers\STM32F407VG_Drivers\Src\stm32f407xx_pwr_driver.c)(0x67617A97)()
+F (..\Drivers\STM32F407VG_Drivers\Src\stm32f407xx_rcc_driver.c)(0x67617A97)()
+F (..\Drivers\STM32F407VG_Drivers\Src\stm32f407xx_rtc_driver.c)(0x67617A97)()
+F (..\Drivers\STM32F407VG_Drivers\Src\stm32f407xx_spi_driver.c)(0x67617A97)()
+F (..\Drivers\STM32F407VG_Drivers\Src\stm32f407xx_timer_driver.c)(0x67617A97)()
+F (..\Drivers\STM32F407VG_Drivers\Src\stm32f407xx_uart_driver.c)(0x67617A97)()
+F (..\Drivers\STM32F407VG_Drivers\Src\stm32f407xx_wwdg_driver.c)(0x67617A97)()
+F (..\Drivers\ARM\m4\CortexM4.c)(0x67617A97)()
